@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-paper font-serif text-ink antialiased;
+  }
+
+  ::selection {
+    @apply bg-accent-soft/40 text-ink;
+  }
+}
+
+@layer components {
+  .editorial-container {
+    @apply mx-auto w-full max-w-editorial px-6 md:px-10;
+  }
+
+  .section-rule {
+    @apply border-t border-line;
+  }
+
+  .ui-label {
+    @apply font-sans text-xs font-medium uppercase tracking-[0.12em] text-ink-faint;
+  }
+
+  .section-kicker-num {
+    @apply inline-flex h-5 min-w-[1.25rem] items-center justify-center border border-line font-sans text-[10px] font-medium text-ink-faint;
+  }
+
+  .filter-chip {
+    @apply border border-line bg-paper-muted px-3 py-2 font-sans text-[10px] uppercase tracking-[0.14em] text-ink-muted;
+  }
+
+  .article-card {
+    @apply transition-colors duration-200;
+  }
+
+  .signal-pill {
+    @apply inline-block rounded-sm border border-line bg-paper px-2 py-0.5 font-sans text-[10px] uppercase tracking-wide text-ink-muted;
+  }
+
+  .signal-pill-ai {
+    @apply border-viz-ai/20 text-viz-ai;
+  }
+
+  .signal-pill-work {
+    @apply border-viz-work/20 text-viz-work;
+  }
+
+  .bg-frame-jobloss {
+    background-color: theme("colors.frame.jobloss");
+  }
+  .bg-frame-industry {
+    background-color: theme("colors.frame.industry");
+  }
+  .bg-frame-skills {
+    background-color: theme("colors.frame.skills");
+  }
+  .bg-frame-hiring {
+    background-color: theme("colors.frame.hiring");
+  }
+  .bg-frame-future {
+    background-color: theme("colors.frame.future");
+  }
+  .bg-frame-other {
+    background-color: theme("colors.frame.other");
+  }
+}

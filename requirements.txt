@@ -1,0 +1,9 @@
+pandas>=2.0
+requests>=2.31
+python-dateutil>=2.8
+jupyter>=1.0
+matplotlib>=3.8
+mediacloud>=5.0
+python-dotenv>=1.0
+
+# Future: pyarrow, newsapi-python, etc.

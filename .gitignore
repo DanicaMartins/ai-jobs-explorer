@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.env.local
+.env*.local
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node / Next.js
+node_modules/
+website/node_modules/
+website/.next/
+website/out/
+website/.turbo/
+*.tsbuildinfo
+
+# Data — exclude large raw/processed corpora
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Visualization — keep frontend_ready only (required for build + audit)
+data/visualizations/*
+!data/visualizations/frontend_ready/
+!data/visualizations/frontend_ready/**
+
+# OS / IDE / Cursor
+.DS_Store
+.idea/
+.vscode/
+.cursor/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Vercel
+.vercel

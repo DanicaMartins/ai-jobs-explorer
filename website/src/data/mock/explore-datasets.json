@@ -1,0 +1,215 @@
+{
+  "coverage": {
+    "meta": {
+      "date_range": { "start": "2020-01-01", "end": "2026-05-29" },
+      "total_articles": 7000
+    },
+    "series": [
+      { "month": "2020-03", "article_count": 42 },
+      { "month": "2020-09", "article_count": 58 },
+      { "month": "2021-06", "article_count": 71 },
+      { "month": "2022-11", "article_count": 89 },
+      { "month": "2023-04", "article_count": 124 },
+      { "month": "2024-01", "article_count": 156 },
+      { "month": "2024-09", "article_count": 198 },
+      { "month": "2025-03", "article_count": 241 },
+      { "month": "2025-11", "article_count": 287 },
+      { "month": "2026-02", "article_count": 312 },
+      { "month": "2026-05", "article_count": 356 }
+    ]
+  },
+  "topics": {
+    "meta": {
+      "topics": [
+        { "topic_id": "layoffs", "label": "Layoffs & job cuts" },
+        { "topic_id": "hiring", "label": "Hiring & skills" },
+        { "topic_id": "automation", "label": "Automation & productivity" },
+        { "topic_id": "policy", "label": "Policy & regulation" }
+      ]
+    },
+    "series": [
+      {
+        "month": "2023-01",
+        "topics": { "layoffs": 0.35, "hiring": 0.25, "automation": 0.22, "policy": 0.18 }
+      },
+      {
+        "month": "2024-06",
+        "topics": { "layoffs": 0.28, "hiring": 0.3, "automation": 0.26, "policy": 0.16 }
+      },
+      {
+        "month": "2025-06",
+        "topics": { "layoffs": 0.22, "hiring": 0.32, "automation": 0.3, "policy": 0.16 }
+      },
+      {
+        "month": "2026-03",
+        "topics": { "layoffs": 0.18, "hiring": 0.28, "automation": 0.34, "policy": 0.2 }
+      }
+    ]
+  },
+  "narrative": {
+    "meta": { "period_label": "2024–2026 (mock)" },
+    "frames": [
+      {
+        "frame_id": "threat_to_jobs",
+        "label": "Threat to jobs",
+        "description": "AI as displacement risk for workers or sectors.",
+        "article_count": 412
+      },
+      {
+        "frame_id": "productivity_gain",
+        "label": "Productivity gain",
+        "description": "Efficiency, augmentation, or output gains.",
+        "article_count": 318
+      },
+      {
+        "frame_id": "policy_regulation",
+        "label": "Policy & regulation",
+        "description": "Government, visas, labor rules, or oversight.",
+        "article_count": 156
+      },
+      {
+        "frame_id": "skills_reskilling",
+        "label": "Skills & reskilling",
+        "description": "Training, upskilling, and workforce adaptation.",
+        "article_count": 203
+      },
+      {
+        "frame_id": "corporate_strategy",
+        "label": "Corporate strategy",
+        "description": "Earnings, capex, org redesign, vendor choices.",
+        "article_count": 267
+      },
+      {
+        "frame_id": "uncertain_mixed",
+        "label": "Mixed / uncertain",
+        "description": "Ambivalent or debate-style coverage.",
+        "article_count": 189
+      }
+    ],
+    "articles_by_frame": {
+      "threat_to_jobs": ["art-001", "art-002"],
+      "productivity_gain": ["art-003"],
+      "policy_regulation": ["art-004"],
+      "skills_reskilling": ["art-005"],
+      "corporate_strategy": ["art-006"],
+      "uncertain_mixed": ["art-007"]
+    }
+  },
+  "network": {
+    "meta": { "node_count": 8, "edge_count": 10 },
+    "nodes": [
+      { "id": "ai", "label": "AI", "group": "ai", "weight": 120 },
+      { "id": "generative-ai", "label": "generative AI", "group": "ai", "weight": 45 },
+      { "id": "layoffs", "label": "layoffs", "group": "work", "weight": 88 },
+      { "id": "jobs", "label": "jobs", "group": "work", "weight": 95 },
+      { "id": "workforce", "label": "workforce", "group": "work", "weight": 62 },
+      { "id": "hiring", "label": "hiring", "group": "work", "weight": 54 },
+      { "id": "automation", "label": "automation", "group": "bridge", "weight": 70 },
+      { "id": "skills", "label": "skills", "group": "work", "weight": 48 }
+    ],
+    "edges": [
+      { "source": "ai", "target": "layoffs", "weight": 42 },
+      { "source": "ai", "target": "jobs", "weight": 38 },
+      { "source": "generative-ai", "target": "workforce", "weight": 22 },
+      { "source": "automation", "target": "jobs", "weight": 30 },
+      { "source": "automation", "target": "workforce", "weight": 28 },
+      { "source": "layoffs", "target": "workforce", "weight": 35 },
+      { "source": "hiring", "target": "skills", "weight": 25 },
+      { "source": "ai", "target": "automation", "weight": 40 },
+      { "source": "jobs", "target": "hiring", "weight": 20 },
+      { "source": "generative-ai", "target": "skills", "weight": 15 }
+    ],
+    "term_articles": {
+      "ai": ["art-001", "art-003", "art-006"],
+      "layoffs": ["art-001", "art-002"],
+      "jobs": ["art-002", "art-005"],
+      "automation": ["art-003", "art-006"]
+    }
+  },
+  "articles": [
+    {
+      "article_id": "art-001",
+      "title": "Tech layoffs accelerate as companies deploy generative AI tools",
+      "url": "https://example.com/art-001",
+      "publication_date": "2025-08-14",
+      "source_domain": "fortune.com",
+      "year": 2025,
+      "month": "2025-08",
+      "relevance_score": 74,
+      "ai_signals": ["ai", "generative ai"],
+      "work_signals": ["layoffs", "jobs"]
+    },
+    {
+      "article_id": "art-002",
+      "title": "Workers push back on AI monitoring in the workplace",
+      "url": "https://example.com/art-002",
+      "publication_date": "2024-03-22",
+      "source_domain": "www.nytimes.com",
+      "year": 2024,
+      "month": "2024-03",
+      "relevance_score": 68,
+      "ai_signals": ["ai"],
+      "work_signals": ["workers", "workplace"]
+    },
+    {
+      "article_id": "art-003",
+      "title": "Automation and AI reshape hiring plans for 2026",
+      "url": "https://example.com/art-003",
+      "publication_date": "2026-01-09",
+      "source_domain": "www.forbes.com",
+      "year": 2026,
+      "month": "2026-01",
+      "relevance_score": 71,
+      "ai_signals": ["ai", "automation"],
+      "work_signals": ["hiring"]
+    },
+    {
+      "article_id": "art-004",
+      "title": "Lawmakers debate H-1B rules amid AI talent competition",
+      "url": "https://example.com/art-004",
+      "publication_date": "2025-05-02",
+      "source_domain": "www.reuters.com",
+      "year": 2025,
+      "month": "2025-05",
+      "relevance_score": 55,
+      "ai_signals": ["ai"],
+      "work_signals": ["hiring"]
+    },
+    {
+      "article_id": "art-005",
+      "title": "Reskilling programs expand as firms adopt AI assistants",
+      "url": "https://example.com/art-005",
+      "publication_date": "2023-11-18",
+      "source_domain": "www.businessinsider.com",
+      "year": 2023,
+      "month": "2023-11",
+      "relevance_score": 62,
+      "ai_signals": ["ai assistant"],
+      "work_signals": ["reskilling", "skills"]
+    },
+    {
+      "article_id": "art-006",
+      "title": "IBM pauses hiring for roles it says AI can absorb",
+      "url": "https://example.com/art-006",
+      "publication_date": "2023-05-02",
+      "source_domain": "arstechnica.com",
+      "year": 2023,
+      "month": "2023-05",
+      "relevance_score": 74,
+      "ai_signals": ["ai"],
+      "work_signals": ["hiring", "jobs"]
+    },
+    {
+      "article_id": "art-007",
+      "title": "Is AI causing tech worker layoffs? The picture is complicated",
+      "url": "https://example.com/art-007",
+      "publication_date": "2025-08-04",
+      "source_domain": "www.seattletimes.com",
+      "year": 2025,
+      "month": "2025-08",
+      "relevance_score": 77,
+      "ai_signals": ["ai"],
+      "work_signals": ["layoffs", "worker"]
+    }
+  ]
+}
